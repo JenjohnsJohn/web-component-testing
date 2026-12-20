@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Web component reconnection test harness</title>
+<style>
+*{box-sizing:border-box}
+body{margin:6vh auto;padding:0 6%;max-width:1080px;font:18px/1.6 system-ui;color:#172e35;background:#f8f6f1}
+button,input,select{padding:.75em 1em;font:inherit;border:1px solid #678;border-radius:.5em}
+button{color:white;background:#174e43;cursor:pointer}
+:focus-visible{outline:3px solid #ac440a;outline-offset:4px}
+tap-counter{display:block}</style></head>
+<body><main><h1>Custom element lifecycle</h1><tap-counter></tap-counter><p role="status" id="result">Running</p></main>
+<script src="demo.js"></script></body></html>
